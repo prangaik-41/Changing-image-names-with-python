@@ -1,18 +1,12 @@
 import os
 
 def rename_images(folder_path):
-    # Allowed image extensions
     extensions = ['.jpg', '.jpeg', '.png', '.bmp', '.gif', '.webp']
-
-    # List all files
     files = os.listdir(folder_path)
 
     count = 1
     for file in files:
-        # Get the file extension
         name, ext = os.path.splitext(file)
-        
-        
         if ext.lower() not in extensions:
             continue
 
@@ -25,5 +19,6 @@ def rename_images(folder_path):
         print(f"Renamed: {file} → {new_name}")
         count += 1
 
-folder = r"C:/Users/Acer/Downloads/New folder"  # change this to your folder path
+folder = r"#Enter file location" 
 rename_images(folder)
+
